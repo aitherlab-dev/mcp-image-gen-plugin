@@ -1,0 +1,11 @@
+{
+  "name": "mcp-image-gen-plugin",
+  "version": "0.1.0",
+  "description": "Generate images with local AI models and manage image generation settings",
+  "author": {
+    "name": "aitherlab-dev"
+  },
+  "repository": "https://github.com/aitherlab-dev/mcp-image-gen-plugin",
+  "license": "MIT",
+  "keywords": ["image-generation", "stable-diffusion", "flux", "mcp"]
+}
