@@ -1,0 +1,20 @@
+{
+  "name": "mcp-image-gen-marketplace",
+  "owner": {
+    "name": "aitherlab-dev"
+  },
+  "metadata": {
+    "description": "Image generation plugin for Claude Code",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "mcp-image-gen-plugin",
+      "source": ".",
+      "description": "Generate images with local AI models and manage image generation settings",
+      "category": "ai-tools",
+      "tags": ["image-generation", "stable-diffusion", "flux", "mcp"],
+      "strict": false
+    }
+  ]
+}
